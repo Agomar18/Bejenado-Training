@@ -175,7 +175,7 @@ with tab1:
     reg_tarifa = st.selectbox("Elige tu suscripción", list(ENLACES_PAGO_STRIPE.keys()))
 
     st.markdown("**Paso 1: Abona tu tarifa de forma segura en Stripe**")
-    url_pago = ELACES_PAGO_STRIPE[reg_tarifa]
+    url_pago = ENLACES_PAGO_STRIPE[reg_tarifa]
     st.link_button(f"💳 PAGAR AHORA ({reg_tarifa})", url_pago, use_container_width=True)
 
     st.markdown("**Paso 2: Confirma tu pago para recibir tu contraseña**")
